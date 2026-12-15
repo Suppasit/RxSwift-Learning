@@ -121,8 +121,7 @@ class ApiController {
     
     /// The api key to communicate with openweathermap.org
     /// Create your own on https://home.openweathermap.org/users/sign_up
-    // let apiKey = BehaviorSubject(value: "")
-     let apiKey = BehaviorSubject(value: "")
+    let apiKey = BehaviorSubject(value: "")
 
     /// API base URL
     let baseURL = URL(string: "http://api.openweathermap.org/data/2.5")!
